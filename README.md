@@ -6,3 +6,9 @@ Yes, there is libguestfs, but is not the same.
 ### qemu-code
 
 Reference and extracted QEMU block/image-format code (e.g., QCOW2, VDI, VMDK, VHDX) for integration into `kernel-vdloop-module`.
+
+### virtubox-code 
+Extra code for vdi from virtualbox
+
+###duckdb
+Syntecthic code reference from virtualbox and qemu as duckdb database
